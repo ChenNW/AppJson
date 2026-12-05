@@ -9,20 +9,20 @@
     },
     {
       "name": "CHM", 
-      "version": "1.8.7",
-      "content":"1.新增DJVU格式文件的阅读 2.优化阅读体验~",
-      "status": "1",
-      "show_experience_view": "1",
-      "isShow": "1"
+      "version": "1.8.8",
+      "content":"优化阅读体验~",
+      "status": "0",
+      "show_experience_view": "0",
+      "isShow": "0"
     },
     {
       "name": "RDQ",
-      "content":"1.新增DJVU格式文件的阅读 2.优化阅读体验~",
-      "version": "2.0.2",
-      "status": "1",
-      "isShow": "1",
-      "show_experience_view": "1",
-      "isShowAdButton": "1"
+      "content":"优化阅读体验~",
+      "version": "2.0.3",
+      "status": "0",
+      "isShow": "0",
+      "show_experience_view": "0",
+      "isShowAdButton": "0"
     },
     {
       "name": "AppStore",
@@ -34,9 +34,9 @@
     {
       "name": "chmreader",
       "content":"优化阅读体验~",
-      "version": "1.4.0",
-      "status": "1",
-      "isShow": "1"
+      "version": "1.4.1",
+      "status": "0",
+      "isShow": "0"
     },
     {
       "name": "chmreadermacOS",
