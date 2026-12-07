@@ -56,10 +56,10 @@
       "name": "chmohos",         
       "content": "1.优化chm阅读,操作更方便\n2.首页文件编辑支持滑动操作\n3.增加文件隐藏功能",
       "version": "1.0.10",       
-      "status": "0",           
-      "isShow": "0",             
-      "newStatus": "0",         
-      "isRw": "1"               
+      "status": "1",           
+      "isShow": "1",             
+      "newStatus": "1",         
+      "isRw": "0"               
     }
   ]
 }
