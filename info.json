@@ -54,7 +54,7 @@
     },
     {
       "name": "chmohos",         
-      "content": "优化chm文件的打开速度,操作更丝滑",
+      "content": "1.优化chm文件的打开速度,操作更丝滑\n2.适配横屏式chm文件的阅读",
       "version": "1.0.11",       
       "status": "0",           
       "isShow": "0",             
