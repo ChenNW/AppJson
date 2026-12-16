@@ -33,7 +33,7 @@
     },
     {
       "name": "chmreader",
-      "content":"优化阅读体验~",
+      "content":"支持文件内音频的播放",
       "version": "1.4.1",
       "status": "1",
       "isShow": "1"
