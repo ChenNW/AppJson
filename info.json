@@ -9,11 +9,11 @@
     },
     {
       "name": "CHM", 
-      "version": "1.8.8",
-      "content":"优化阅读体验~",
-      "status": "1",
-      "show_experience_view": "1",
-      "isShow": "1"
+      "version": "1.8.9",
+      "content":"1.CHM文件支持文件内音频的播放\n2.统计模块升级到2.0版本\n3.首页电子书支持修改封面和轻扫选择批量文件\n4.优化横屏时翻页方式跟竖屏一致",
+      "status": "0",
+      "show_experience_view": "0",
+      "isShow": "0"
     },
     {
       "name": "RDQ",
