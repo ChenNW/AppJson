@@ -17,12 +17,12 @@
     },
     {
       "name": "RDQ",
-      "content":"优化阅读体验~",
-      "version": "2.0.3",
-      "status": "1",
-      "isShow": "1",
-      "show_experience_view": "1",
-      "isShowAdButton": "1"
+      "content":"1.CHM文件支持文件内音频的播放\n2.统计模块升级到2.0版本\n3.首页电子书支持修改封面和轻扫选择批量文件\n4.优化横屏时翻页方式跟竖屏一致",
+      "version": "2.0.4",
+      "status": "0",
+      "isShow": "0",
+      "show_experience_view": "0",
+      "isShowAdButton": "0"
     },
     {
       "name": "AppStore",
