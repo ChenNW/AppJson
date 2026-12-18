@@ -35,15 +35,15 @@
       "name": "chmreader",
       "content":"支持文件内音频的播放",
       "version": "1.4.3",
-      "status": "0",
-      "isShow": "0"
+      "status": "1",
+      "isShow": "1"
     },
     {
       "name": "chmreadermacOS",
       "content":"支持文件内音频的播放",
       "version": "1.0.7",
-      "status": "0",
-      "isShow": "0"
+      "status": "1",
+      "isShow": "1"
     },
     {
       "name": "guoxue",
