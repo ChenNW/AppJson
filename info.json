@@ -9,20 +9,20 @@
     },
     {
       "name": "CHM", 
-      "version": "1.8.9",
-      "content":"1.CHM文件支持文件内音频的播放\n2.统计模块升级到2.0版本\n3.首页电子书支持修改封面和轻扫选择批量文件\n4.优化横屏时翻页方式跟竖屏一致",
-      "status": "1",
-      "show_experience_view": "1",
-      "isShow": "1"
+      "version": "1.9.0",
+      "content":"1.我的页面增加我的笔记功能和回收站功能\n2.chm格式的文件增加多项功能",
+      "status": "0",
+      "show_experience_view": "0",
+      "isShow": "0"
     },
     {
       "name": "RDQ",
-      "content":"1.CHM文件支持文件内音频的播放\n2.统计模块升级到2.0版本\n3.首页电子书支持修改封面和轻扫选择批量文件\n4.优化横屏时翻页方式跟竖屏一致",
-      "version": "2.0.4",
-      "status": "1",
-      "isShow": "1",
-      "show_experience_view": "1",
-      "isShowAdButton": "1"
+      "content":"1.我的页面增加我的笔记功能和回收站功能\n2.chm格式的文件增加多项功能",
+      "version": "2.0.5",
+      "status": "0",
+      "isShow": "0",
+      "show_experience_view": "0",
+      "isShowAdButton": "0"
     },
     {
       "name": "AppStore",
@@ -33,17 +33,17 @@
     },
     {
       "name": "chmreader",
-      "content":"支持文件内音频的播放",
-      "version": "1.4.3",
-      "status": "1",
-      "isShow": "1"
+      "content":"chm格式的文件增加多项功能",
+      "version": "1.4.4",
+      "status": "0",
+      "isShow": "0"
     },
     {
       "name": "chmreadermacOS",
-      "content":"支持文件内音频的播放",
-      "version": "1.0.7",
-      "status": "1",
-      "isShow": "1"
+      "content":"增加文字编码、搜索与图片导出功能",
+      "version": "1.0.8",
+      "status": "0",
+      "isShow": "0"
     },
     {
       "name": "guoxue",
