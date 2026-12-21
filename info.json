@@ -11,18 +11,18 @@
       "name": "CHM", 
       "version": "1.9.0",
       "content":"1.我的页面增加我的笔记功能和回收站功能\n2.chm格式的文件增加多项功能",
-      "status": "0",
-      "show_experience_view": "0",
-      "isShow": "0"
+      "status": "1",
+      "show_experience_view": "1",
+      "isShow": "1"
     },
     {
       "name": "RDQ",
       "content":"1.我的页面增加我的笔记功能和回收站功能\n2.chm格式的文件增加多项功能",
       "version": "2.0.5",
-      "status": "0",
-      "isShow": "0",
-      "show_experience_view": "0",
-      "isShowAdButton": "0"
+      "status": "1",
+      "isShow": "1",
+      "show_experience_view": "1",
+      "isShowAdButton": "1"
     },
     {
       "name": "AppStore",
@@ -35,15 +35,15 @@
       "name": "chmreader",
       "content":"chm格式的文件增加多项功能",
       "version": "1.4.4",
-      "status": "0",
-      "isShow": "0"
+      "status": "1",
+      "isShow": "1"
     },
     {
       "name": "chmreadermacOS",
       "content":"增加文字编码、搜索与图片导出功能",
       "version": "1.0.8",
-      "status": "0",
-      "isShow": "0"
+      "status": "1",
+      "isShow": "1"
     },
     {
       "name": "guoxue",
