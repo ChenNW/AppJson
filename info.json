@@ -54,12 +54,10 @@
     },
     {
       "name": "chmohos",         
-      "content": "1.首页功能优化\n2.优化对CHM格式的兼容\n3.提升用户体验",
-      "version": "1.1.0",       
-      "status": "1",           
-      "isShow": "1",             
-      "newStatus": "1",         
-      "isRw": "0"               
+      "content": "1.优化chm文件的搜索功能\n2.新增chm文件的图片提取功能\n3.新增我的笔记和回收站功能\n4.提升用户体验",
+      "version": "1.1.0",               
+      "isShow": "0",             
+      "newStatus": "0",                      
     }
   ]
 }
