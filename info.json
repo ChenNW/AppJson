@@ -57,7 +57,7 @@
       "content": "1.优化chm文件的搜索功能\n2.新增chm文件的图片提取功能\n3.新增我的笔记和回收站功能\n4.提升用户体验",
       "version": "1.1.1",               
       "isShow": "1",             
-      "newStatus": "1",                      
+      "newStatus": "1"                     
     }
   ]
 }
