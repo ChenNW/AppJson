@@ -8,7 +8,7 @@
       "isShow": "Y"
     },
     {
-      "name": "CHM", 
+      "name": "CHM",
       "version": "1.9.0",
       "content":"1.我的页面增加我的笔记功能和回收站功能\n2.chm格式的文件增加多项功能",
       "status": "1",
@@ -26,38 +26,39 @@
     },
     {
       "name": "AppStore",
-      "content":"",
+      "content": "",
       "version": "1.1",
       "status": "1",
       "isShow": "Y"
     },
     {
       "name": "chmreader",
-      "content":"chm格式的文件增加多项功能",
+      "content": "chm格式的文件增加多项功能",
       "version": "1.4.4",
       "status": "1",
       "isShow": "1"
     },
     {
       "name": "chmreadermacOS",
-      "content":"增加文字编码、搜索与图片导出功能",
+      "content": "增加文字编码、搜索与图片导出功能",
       "version": "1.0.8",
       "status": "1",
       "isShow": "1"
     },
     {
       "name": "guoxue",
-      "content":"",
+      "content": "",
       "version": "1.2",
       "status": "1",
       "isShow": "Y"
     },
     {
-      "name": "chmohos",         
+      "name": "chmohos",
       "content": "1.优化chm文件的搜索功能\n2.新增chm文件的图片提取功能\n3.新增我的笔记和回收站功能\n4.提升用户体验",
-      "version": "1.1.1",               
-      "isShow": "1",             
-      "newStatus": "1"                     
+      "version": "1.1.1",
+      "isShow": "1",
+      "newStatus": "1",
+      "skins": [{"id":"amber-dusk","name":"琥珀秋笺","version":"1.0.0","defaultMode":"light","size":283436,"sha256":"adaf40ab1ddb1f16b0b869f46820f4c312cf8ebf576af7672b6b35939865609d","url":"https://raw.githubusercontent.com/ChenNW/AppJson/main/skins/amber-dusk.skin.zip"}]
     }
   ]
 }
