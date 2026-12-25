@@ -59,6 +59,13 @@
       "isShow": "1",
       "newStatus": "1",
       "skins": [{"id":"amber-study","name":"琥珀","version":"1.0.0","defaultMode":"light","size":815071,"sha256":"b2f0ef8c69a3797d74789bcdb74c6eb95eae25328ad9ae1ac0b6ea7b8d071d2e","url":"https://raw.githubusercontent.com/ChenNW/AppJson/main/skins/amber-study.skin.zip"},{"id":"dusk-mountain","name":"暮山","version":"1.0.0","defaultMode":"dark","size":861586,"sha256":"31abd8e48748706f75a618a1d3559d666815ca787eed4cc7c0e91734fc365dad","url":"https://raw.githubusercontent.com/ChenNW/AppJson/main/skins/dusk-mountain.skin.zip"},{"id":"tide-whisper","name":"听潮","version":"1.0.0","defaultMode":"light","size":804756,"sha256":"fa880c26de28bae9f65c5fe67c07fa9905178c393290d7c7011d805e3fc58174","url":"https://raw.githubusercontent.com/ChenNW/AppJson/main/skins/tide-whisper.skin.zip"},{"id":"obsidian-gold","name":"曜金","version":"1.0.0","defaultMode":"dark","size":633407,"sha256":"58cd8e82440839d66fbb2b77561aaaa326ff5cfd301a5922ec5dadaaa966ffaf","url":"https://raw.githubusercontent.com/ChenNW/AppJson/main/skins/obsidian-gold.skin.zip"},{"id":"rouge-mist","name":"绯烟","version":"1.0.0","defaultMode":"light","size":774586,"sha256":"122fc39dee82f6a1bcc9389ba9b8012db50808267d1c8584d4b09eccebdb0b73","url":"https://raw.githubusercontent.com/ChenNW/AppJson/main/skins/rouge-mist.skin.zip"},{"id":"pine-glade","name":"松间","version":"1.0.0","defaultMode":"light","size":943713,"sha256":"13016146ee9035a821ed068b1a58dd60f2adb658bc5955c60092cd2ad2a41196","url":"https://raw.githubusercontent.com/ChenNW/AppJson/main/skins/pine-glade.skin.zip"}]
+    },
+    {
+      "name": "yejianreader",
+      "content": "",
+      "version": "1.0.1",
+      "status": "1",
+      "isShow": "1"
     }
   ]
 }
