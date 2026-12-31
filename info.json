@@ -9,11 +9,11 @@
     },
     {
       "name": "CHM",
-      "version": "1.9.1",
-      "content":"1.我的页面增加皮肤主题功能\n2.优化chm格式的文件阅读体验",
-      "status": "1",
-      "show_experience_view": "1",
-      "isShow": "1"
+      "version": "1.9.2",
+      "content":"优化chm格式的文件阅读体验",
+      "status": "0",
+      "show_experience_view": "0",
+      "isShow": "0"
     },
     {
       "name": "RDQ",
@@ -33,10 +33,10 @@
     },
     {
       "name": "chmreader",
-      "content": "1.我的页面增加皮肤主题功能\n2.优化chm格式的文件阅读体验",
-      "version": "1.4.5",
-      "status": "1",
-      "isShow": "1"
+      "content": "优化chm格式的文件阅读体验",
+      "version": "1.4.6",
+      "status": "0",
+      "isShow": "0"
     },
     {
       "name": "chmreadermacOS",
